@@ -1,4 +1,4 @@
-### ## WELCHE GESELLSCHAFTLICHE HERAUSFORDERUNG ADRESSIERT EUER PROTOTYP?
+## WELCHE GESELLSCHAFTLICHE HERAUSFORDERUNG ADRESSIERT EUER PROTOTYP?
 Verlage sind häufig zu drastischen Sparmaßnahmen gezwungen, denn der finanzielle Druck durch sinkende Auflagenzahlen und geringe Einnahmen aus dem Digitalgeschäft ist hoch – auch das Vertrauen in den Journalismus sinkt. Kontakt mit den Leser*innen? Fehlanzeige. Zwar gibt es Leserbriefe und Kommentarspalten, aber selten konstruktiven Dialog zwischen Journalistinnen und Lesern. Bisher haben sich Redaktionen vor allem als Sender verstanden, nicht als Empfänger. Wir glauben: Beides muss sich ändern.
 
 ### WIE GEHT IHR DAS PROBLEM AN?
